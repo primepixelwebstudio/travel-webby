@@ -1,0 +1,130 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Booking — Coop Travel eSIM</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&family=Plus+Jakarta+Sans:wght@500;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <div class="site-shell">
+    <header class="topbar">
+      <a href="index.html" class="brand"><span class="brand-coop">coop <strong>travel<span>eSIM</span></strong></span></a>
+      <nav class="desktop-nav">
+        <a href="lounges.html">Lounges</a>
+        <a href="details.html">Lounge Pass</a>
+        <a href="journal.html">Journal</a>
+        <a href="faq.html">Help</a>
+      </nav>
+      <div class="topbar-actions">
+        <a href="details.html" class="wallet-pill">£999.99</a>
+      </div>
+    </header>
+
+    <main>
+      <section class="page-hero page-hero-booking">
+        <div class="page-hero-copy">
+          <span class="eyebrow">Clear structure • premium booking</span>
+          <h1>Book your lounge in a cleaner flow.</h1>
+          <p>Everything is spaced better, organized better, and feels much closer to a proper client delivery.</p>
+        </div>
+      </section>
+
+      <section class="section">
+        <div class="booking-layout">
+          <div class="booking-panel glass">
+            <div class="form-grid two">
+              <label>
+                <span>Lounge</span>
+                <select>
+                  <option>SIN · Ambassador Transit</option>
+                  <option>BHX · Aspire Lounge</option>
+                  <option>LHR · No1 Lounge Heathrow</option>
+                </select>
+              </label>
+
+              <div class="form-grid two">
+                <label>
+                  <span>Date</span>
+                  <input type="date" value="2026-03-14" />
+                </label>
+                <label>
+                  <span>Time</span>
+                  <input type="time" value="12:00" />
+                </label>
+              </div>
+            </div>
+
+            <label>
+              <span>Flight number</span>
+              <input type="text" placeholder="e.g. BA 289 · EK 002" />
+            </label>
+
+            <div class="passenger-list">
+              <div class="passenger-row">
+                <div><strong>Adult (12+)</strong><small>$42 each</small></div>
+                <div class="stepper"><button type="button">-</button><span>3</span><button type="button">+</button></div>
+              </div>
+              <div class="passenger-row">
+                <div><strong>Child (5–12)</strong><small>$22 each</small></div>
+                <div class="stepper"><button type="button">-</button><span>1</span><button type="button">+</button></div>
+              </div>
+              <div class="passenger-row">
+                <div><strong>Infant (under 5)</strong><small>Free</small></div>
+                <div class="stepper"><button type="button">-</button><span>2</span><button type="button">+</button></div>
+              </div>
+            </div>
+
+            <div class="total-grid">
+              <div><span>Subtotal</span><strong>$148</strong></div>
+              <div><span>Guests</span><strong>6</strong></div>
+              <div><span>Total</span><strong>$148</strong></div>
+            </div>
+
+            <div class="action-row">
+              <a href="details.html" class="btn btn-primary btn-full">Confirm & continue</a>
+            </div>
+          </div>
+
+          <div class="side-column">
+            <div class="summary-card glass">
+              <div class="tab-row">
+                <span class="tab active">Details</span>
+                <span class="tab">Timings</span>
+                <span class="tab">Conditions</span>
+              </div>
+              <div class="visual-box visual-soft"></div>
+              <h3>Aspire Lounge</h3>
+              <p>Birmingham Airport • 3 hour stay</p>
+              <div class="pill-row">
+                <span>Air conditioning</span><span>Wi‑Fi</span><span>TV</span><span>Flight monitor</span>
+              </div>
+            </div>
+
+            <div class="summary-card glass">
+              <div class="tab-row">
+                <span class="tab active">Stripe</span>
+                <span class="tab">Wallet</span>
+                <span class="tab">Coupon</span>
+              </div>
+              <div class="line-item"><span>Adult × 3</span><strong>$126</strong></div>
+              <div class="line-item"><span>Child × 1</span><strong>$22</strong></div>
+              <div class="line-item"><span>Infant × 2</span><strong>Free</strong></div>
+              <div class="line-item total"><span>Total</span><strong>$148</strong></div>
+              <div class="action-row">
+                <a href="index.html" class="btn btn-ghost btn-full">Back home</a>
+                <a href="details.html" class="btn btn-primary btn-full">Book now</a>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+    </main>
+
+    <script src="script.js"></script>
+  </div>
+</body>
+</html>
